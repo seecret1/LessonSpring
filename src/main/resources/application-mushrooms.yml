@@ -1,0 +1,5 @@
+app:
+  restaurant:
+    name: Mushrooms
+    menu:
+      - Salad with mushrooms

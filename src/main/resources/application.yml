@@ -1,0 +1,18 @@
+app:
+  restaurant:
+    name: New way
+    menu:
+      - Salad
+      - Pasta
+      - Meat
+      - Coffee
+    employees:
+      paul:
+        position: Chef
+        salary: 350
+      amand:
+        position: waiter
+        salary: 120
+    address:
+      city: Moscow
+      street: Pushkina
