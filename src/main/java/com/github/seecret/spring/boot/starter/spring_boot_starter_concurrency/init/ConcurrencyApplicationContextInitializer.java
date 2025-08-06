@@ -13,7 +13,6 @@ public class ConcurrencyApplicationContextInitializer implements ApplicationCont
     @Override
     public void initialize(ConfigurableApplicationContext applicationContext) {
         LOG.info("Вызов ConcurrencyApplicationContextInitializer");
-
         applicationContext.getBeanFactory().registerSingleton("concurrencyApplicationContextInitializer", new ThreadsInfo());
     }
 }
