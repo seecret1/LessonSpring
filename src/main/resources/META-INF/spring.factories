@@ -1,0 +1,8 @@
+org.springframework.boot.ApplicationContextInitializer=\
+  com.github.seecret.spring.boot.starter.spring_boot_starter_concurrency.init.ConcurrencyApplicationContextInitializer
+
+org.springframework.boot.env.EnvironmentPostProcessor=\
+  com.github.seecret.spring.boot.starter.spring_boot_starter_concurrency.init.ConcurrencyEnvironmentPostProcessor
+
+org.springframework.boot.diagnostics.FailureAnalyzer=\
+  com.github.seecret.spring.boot.starter.spring_boot_starter_concurrency.analyzer.ConcurrencyFailureAnalyzer
